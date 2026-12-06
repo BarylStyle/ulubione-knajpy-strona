@@ -1,21 +1,21 @@
 :root {
-  --bg: #fffaf6;
-  --text: #2b1d1a;
-  --muted: #7a6661;
-  --accent: #e4334f;
+  --bg: #f2f6f8;
+  --text: #15232d;
+  --muted: #5b6d78;
+  --accent: #2b6a8c;
   --card: #ffffff;
-  --line: #f0e1da;
+  --line: #dde7ec;
   color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1b1413;
-    --text: #f6ece8;
-    --muted: #b7a29c;
-    --accent: #ff6b6b;
-    --card: #261c1b;
-    --line: #3a2c2a;
+    --bg: #0e1418;
+    --text: #eaf2f6;
+    --muted: #a3b4be;
+    --accent: #8fcbe8;
+    --card: #18222a;
+    --line: #24313a;
   }
 }
 
